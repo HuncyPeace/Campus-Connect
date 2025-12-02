@@ -141,6 +141,7 @@ h2 {
     grid-template-columns: repeat(4, 1fr);
     gap: 25px;
     margin-bottom: 40px;
+    justify-content: space-between
 }
 
 .feature-box {
@@ -148,6 +149,7 @@ h2 {
     padding: 20px;
     background: #f8fafc;
     border-radius: 12px;
+    justify-content: space-between ;
 }
 
 .icon {
