@@ -2,157 +2,212 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CampusConnect – Smart Student Portal</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusConnect – Smart Student Portal</title>
 
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 
-    <!-- External CSS -->
-    <link rel="stylesheet" href="style.css" />
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
+  <!-- HEADER / NAVBAR -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-mark">CC</span>
+        <span class="logo-text">CampusConnect</span>
+      </div>
 
-    <!-- Slide 1: Title Slide -->
-    <section class="slide full-slide">
-        <div class="content-center">
-            <h1>CampusConnect</h1>
-            <h2><i>Uniting campuses, empowering people</i></h2>
-            <img src="Campus-Connect (Front Image).jpeg" class="slide-image" alt="Campus Students">
-            <p class="subtitle">A complete student platform</p>
-        </div>
-    </section>
+      <nav class="nav-links">
+        <a href="#hero" class="nav-link scroll-link active">Home</a>
+        <a href="#schedules" class="nav-link scroll-link">Schedules</a>
+        <a href="#radar" class="nav-link scroll-link">On the Radar</a>
+        <a href="#features" class="nav-link scroll-link">Brain Boost</a>
+        <a href="#team" class="nav-link scroll-link">Team</a>
+      </nav>
 
-    <!-- Slide 2: Problem Statement -->
-    <section class="slide white">
-        <h2 class="slide-title">Schedules at a Glance</h2>
+      <button id="authBtn" class="nav-cta">Login</button>
 
-        <div class="three-columns">
+      <!-- Mobile Toggle -->
+      <button id="navToggle" class="nav-toggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
 
-            <div class="card">
-                <img src="TimeTable.jpeg" class="card-img">
-                <h3>Day Map</h3>
-                <p><i></i>“Hi Atharva, here's Your Day Map for today.”</i>
-                </p>
-            </div>
+    <!-- Mobile Menu -->
+    <nav id="mobileMenu" class="mobile-nav">
+      <a href="#hero" class="scroll-link">Home</a>
+      <a href="#schedules" class="scroll-link">Schedules</a>
+      <a href="#radar" class="scroll-link">On the Radar</a>
+      <a href="#features" class="scroll-link">Brain Boost</a>
+      <a href="#team" class="scroll-link">Team</a>
+    </nav>
+  </header>
 
-            <div class="card">
-                <img src="Group Study.jpeg" class="card-img">
-                <h3>Study Jam !</h3>
-                <p><i>"Today'Study Jams are Waiting...".</i></p>
-            </div>
+  <!-- Slide 1: Hero / Title Slide -->
+  <section id="hero" class="slide full-slide hero-section">
+    <div class="hero-content reveal">
+      <h1>CampusConnect</h1>
+      <h2><i>Uniting campuses, empowering people</i></h2>
+      <p class="subtitle">
+        A complete student platform to organize your day, discover events, and connect with your crew.
+      </p>
+      <div class="hero-actions">
+        <a href="#features" class="primary-btn scroll-link">Explore Features</a>
+        <a href="#schedules" class="ghost-btn scroll-link">View Day Map</a>
+      </div>
+    </div>
 
-            <div class="card">
-                <img src="Clubs.jpeg" class="card-img">
-                <h3>Hang0ut Hub</h3>
-                <p><i>Crew Calling..</i></p>
-            </div>
+    <div class="hero-image-wrapper reveal delay-1">
+      <!-- Change src to your actual image name -->
+      <img src="Campus-Connect (Front Image).jpeg" class="hero-image" alt="Campus Students" />
+      <div class="hero-floating-card">
+        <p>“Hyy, here’s your day at a glance.”</p>
+      </div>
+    </div>
 
-        </div>
-    </section>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+  </section>
 
-    <!-- Slide 3: Objectives -->
-    <section class="slide blue">
-        <h2 class="slide-title-white">On The Radar</h2>
+  <!-- Slide 2: Schedules at a Glance -->
+  <section id="schedules" class="slide white">
+    <h2 class="slide-title reveal">Schedules at a Glance</h2>
 
-        <div class="four-columns">
+    <div class="three-columns">
+      <div class="card reveal">
+        <img src="TimeTable.jpeg" class="card-img" alt="Timetable">
+        <h3>Day Map</h3>
+        <p><i>“Hi Atharva, here's your Day Map for today.”</i></p>
+      </div>
 
-            <div class="obj-card">
-                <img src="fest.jpeg" class="obj-img">
-                <h3>Events</h3>
-            </div>
+      <div class="card reveal delay-1">
+        <img src="Group Study 02.jpeg" class="card-img" alt="Group Study">
+        <h3>Study Jam!</h3>
+        <p><i>“Today's study jams are waiting…”</i></p>
+      </div>
 
-            <div class="obj-card">
-                <img src="hackthon.jpeg" class="obj-img">
-                <h3>Hackthons</h3>
-            </div>
+      <div class="card reveal delay-2">
+        <img src="Clubs.jpeg" class="card-img" alt="Clubs">
+        <h3>Hangout Hub</h3>
+        <p><i>“Crew calling… where are we meeting?”</i></p>
+      </div>
+    </div>
+  </section>
 
-            <div class="obj-card">
-                <img src="collebration.jpeg" class="obj-img">
-                <h3>Enhanced Collaboration</h3>
-            </div>
+  <!-- Slide 3: On The Radar -->
+  <section id="radar" class="slide blue">
+    <h2 class="slide-title-white reveal">On The Radar</h2>
 
-            <div class="obj-card">
-                <img src="create.jpeg" class="obj-img">
-                <h3>Create</h3>
-            </div>
+    <div class="four-columns">
+      <div class="obj-card reveal">
+        <img src="fest.jpeg" class="obj-img" alt="Events">
+        <h3>Events</h3>
+        <p>Never miss campus fests, talks, and meetups.</p>
+      </div>
 
-        </div>
-    </section>
+      <div class="obj-card reveal delay-1">
+        <img src="hackthon.jpeg" class="obj-img" alt="Hackathons">
+        <h3>Hackathons</h3>
+        <p>Find hackathons, form teams, and ship ideas.</p>
+      </div>
 
-    <!-- Slide 4: Features -->
-    <section class="slide white">
-        <h2 class="slide-title">Brain Boost</h2>
+      <div class="obj-card reveal delay-2">
+        <img src="collebration.jpeg" class="obj-img" alt="Collaboration">
+        <h3>Enhanced Collaboration</h3>
+        <p>Work with classmates, clubs, and mentors in sync.</p>
+      </div>
 
-        <div class="feature-grid">
-            <div class="feature-box">
-                <i class="fa-solid fa-chalkboard"></i>
-                <p>College Crunsh</p>
-            </div>
-            <div class="feature-box">
-                <i class="fa-solid fa-brain"></i>
-                <p>Creative Corner</p>
-            </div>
-            <div class="feature-box">
-                <i class="fa-solid fa-baseball"></i>
-                <p>Arena Hub</p>
-            </div>
+      <div class="obj-card reveal delay-3">
+        <img src="create.jpeg" class="obj-img" alt="Create">
+        <h3>Create</h3>
+        <p>Launch your own study groups, clubs, and events.</p>
+      </div>
+    </div>
+  </section>
 
+  <!-- Slide 4: Features -->
+  <section id="features" class="slide white">
+    <h2 class="slide-title reveal">Brain Boost</h2>
 
-    </section>
+    <div class="feature-grid">
+      <div class="feature-box reveal">
+        <i class="fa-solid fa-chalkboard icon"></i>
+        <h3>College Crunch</h3>
+        <p>Centralized dashboard for schedules, notices, and deadlines.</p>
+      </div>
 
-    <!-- Slide 5: Footer / Connect With Us -->
-    <section class="slide blue footer-section">
-        <h2 class="slide-title-white">Connect With Us</h2>
+      <div class="feature-box reveal delay-1">
+        <i class="fa-solid fa-brain icon"></i>
+        <h3>Creative Corner</h3>
+        <p>Showcase projects, portfolios, and creative work to peers.</p>
+      </div>
 
-        <!-- Team Members -->
-        <div class="team-grid">
-            <div class="team-card">
-                <img src="Profile.jpg" class="team-photo">
-                <p>Atharva Ghule</p>
-            </div>
-            <div class="team-card">
-                <img src="https://images.unsplash.com/photo-1607746241675-6019a8a0f9b5?q=80&w=400" class="team-photo">
-                <p>Aayush Hagawane</p>
-            </div>
-            <div class="team-card">
-                <img src="https://images.unsplash.com/photo-1607746241675-6019a8a0f9b5?q=80&w=400" class="team-photo">
-                <p>Neha Gurav</p>
-            </div>
-            <div class="team-card">
-                <img src="https://images.unsplash.com/photo-1607746241675-6019a8a0f9b5?q=80&w=400" class="team-photo">
-                <p>Gargee Jagtap</p>
-            </div>
-            <div class="team-card">
-                <img src="https://images.unsplash.com/photo-1607746241675-6019a8a0f9b5?q=80&w=400" class="team-photo">
-                <p>Sonali Gawade</p>
-            </div>
-            <div class="team-card">
-                <img src="https://images.unsplash.com/photo-1607746241675-6019a8a0f9b5?q=80&w=400" class="team-photo">
-                <p>Priya Jadhav</p>
-            </div>
-        </div>
+      <div class="feature-box reveal delay-2">
+        <i class="fa-solid fa-baseball icon"></i>
+        <h3>Arena Hub</h3>
+        <p>Track sports events, tournaments, and practice sessions.</p>
+      </div>
 
-        <!-- Contact & Links -->
-        <div class="footer-links">
-            <a href="mailto:help@company.com">Help & Support</a> |
-            <a href="#">Privacy Policy</a> |
-            <a href="#">Terms of Service</a>
-        </div>
+      <div class="feature-box reveal delay-3">
+        <i class="fa-solid fa-users icon"></i>
+        <h3>Community Feed</h3>
+        <p>Announcements, polls, and updates from your campus network.</p>
+      </div>
+    </div>
 
-        <!-- Social Media -->
-        <div class="social-icons">
-            <a href="#"><img src="https://img.icons8.com/ios-glyphs/30/ffffff/facebook-new.png" /></a>
-            <a href="#"><img src="https://img.icons8.com/ios-glyphs/30/ffffff/twitter.png" /></a>
-            <a href="#"><img src="https://img.icons8.com/ios-glyphs/30/ffffff/instagram-new.png" /></a>
-            <a href="#"><img src="https://img.icons8.com/ios-glyphs/30/ffffff/linkedin.png" /></a>
-        </div>
+  <!-- Slide 5: Team / Connect With Us -->
+  <section id="team" class="slide blue footer-section">
+    <h2 class="slide-title-white reveal">Connect With Us</h2>
 
-        <!-- Made with Love -->
-        <p class="made-with-love">Made with ❤️ by our amazing team</p>
-    </section>
+   
+
+    <!-- Simple contact form (for JS demo) -->
+    <form id="contactForm" class="contact-form reveal">
+      <h3>Contect US 👋</h3>
+      <div class="form-row">
+        <input type="text" name="name" placeholder="Your Name" />
+        <input type="email" name="email" placeholder="Your Email" />
+      </div>
+      <textarea name="message" rows="3" placeholder="Your Message"></textarea>
+      <button type="submit" class="primary-btn full-width">Send Message</button>
+    </form>
+
+    <!-- Contact & Links -->
+    <div class="footer-links reveal">
+      <a href="mailto:help@company.com">Help & Support</a> |
+      <a href="#">Privacy Policy</a> |
+      <a href="#">Terms of Service</a>
+    </div>
+
+    <!-- Social Media -->
+    <div class="social-icons reveal">
+      <a href="#"><img src="https://img.icons8.com/ios-glyphs/30/ffffff/facebook-new.png" alt="Facebook" /></a>
+      <a href="#"><img src="https://img.icons8.com/ios-glyphs/30/ffffff/twitter.png" alt="Twitter" /></a>
+      <a href="#"><img src="https://img.icons8.com/ios-glyphs/30/ffffff/instagram-new.png" alt="Instagram" /></a>
+      <a href="#"><img src="https://img.icons8.com/ios-glyphs/30/ffffff/linkedin.png" alt="LinkedIn" /></a>
+    </div>
+
+    <!-- Made with Love -->
+    <p class="made-with-love reveal">Made with ❤️ by our amazing team</p>
+  </section>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+
+</html>
