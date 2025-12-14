@@ -1,8 +1,3 @@
-/* ================================
-   CampusConnect - Main JS
-=================================== */
-
-// 1. MOBILE NAV TOGGLE
 const navToggle = document.getElementById("navToggle");
 const mobileMenu = document.getElementById("mobileMenu");
 
@@ -13,7 +8,7 @@ if (navToggle && mobileMenu) {
   });
 }
 
-// 2. SMOOTH SCROLL FOR NAV LINKS
+
 const scrollLinks = document.querySelectorAll(".scroll-link");
 const navLinks = document.querySelectorAll(".nav-link");
 
@@ -29,7 +24,7 @@ scrollLinks.forEach((link) => {
         section.scrollIntoView({ behavior: "smooth" });
       }
 
-      // Close mobile nav after click
+      
       if (mobileMenu && mobileMenu.classList.contains("open")) {
         mobileMenu.classList.remove("open");
         navToggle && navToggle.classList.remove("open");
@@ -38,13 +33,12 @@ scrollLinks.forEach((link) => {
   });
 });
 
-// 3. ACTIVE NAV LINK ON SCROLL
 const sections = document.querySelectorAll("section[id]");
 
 function updateActiveNav() {
   let currentId = "";
 
-  const scrollY = window.scrollY + 120; // offset for navbar
+  const scrollY = window.scrollY + 120; 
 
   sections.forEach((section) => {
     const top = section.offsetTop;
@@ -67,7 +61,7 @@ function updateActiveNav() {
 
 window.addEventListener("scroll", updateActiveNav);
 
-// 4. BACK TO TOP BUTTON
+
 const backToTopBtn = document.getElementById("backToTop");
 
 if (backToTopBtn) {
@@ -84,7 +78,7 @@ if (backToTopBtn) {
   });
 }
 
-// 5. SCROLL REVEAL
+
 const revealElements = document.querySelectorAll(".reveal");
 
 if ("IntersectionObserver" in window) {
@@ -104,11 +98,11 @@ if ("IntersectionObserver" in window) {
 
   revealElements.forEach((el) => observer.observe(el));
 } else {
-  // Fallback
+  
   revealElements.forEach((el) => el.classList.add("visible"));
 }
 
-// 6. TOAST / ALERT SYSTEM
+
 function showToast(message, type = "info") {
   let container = document.getElementById("toastContainer");
 
@@ -157,7 +151,6 @@ function showToast(message, type = "info") {
   }, 2600);
 }
 
-// 7. CONTACT FORM VALIDATION
 const contactForm = document.getElementById("contactForm");
 
 if (contactForm) {
@@ -192,7 +185,6 @@ function isValidEmail(email) {
   return re.test(email);
 }
 
-// 8. DUMMY LOGIN STATE USING LOCALSTORAGE
 const authBtn = document.getElementById("authBtn");
 
 if (authBtn) {
